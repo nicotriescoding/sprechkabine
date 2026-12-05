@@ -1,0 +1,848 @@
+{
+ "version": 2,
+ "stand": "2026-12-04",
+ "hinweis": "Leere Felder = noch nicht gemessen. Messung 48 h nach Posting.",
+ "videos": [
+  {
+   "id": 1,
+   "titel": "Kinder-Post (Frankreich)",
+   "thema": "Familie/Kinder",
+   "tags": [],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-04",
+   "slot": "abend",
+   "status": "gepostet",
+   "datei": "reddit_short2/reddit_kids_v5_wow_leise.mp4",
+   "datei_klein": "reddit_short/klein/kinder.mp4",
+   "notiz": "Posting am 4.12. abends, genaue Uhrzeit nachtragen",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "23:05"
+  },
+  {
+   "id": 2,
+   "titel": "Hochzeit: Schwager",
+   "thema": "Hochzeit",
+   "tags": [],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-05",
+   "slot": "nachmittag",
+   "status": "geplant",
+   "datei": "reddit_short3/hochzeit_entwurf_v6.mp4",
+   "datei_klein": "reddit_short/klein/hochzeit.mp4",
+   "notiz": "Sa 5.12. 15 Uhr",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "15:00"
+  },
+  {
+   "id": 3,
+   "titel": "Gründer-Burnout",
+   "thema": "Karriere/Burnout",
+   "tags": [],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-05",
+   "slot": "vormittag",
+   "status": "geplant",
+   "datei": "reddit_short4/reddit_short4_burnout_v3.mp4",
+   "datei_klein": "reddit_short/klein/burnout.mp4",
+   "notiz": "Sa 5.12. 10 Uhr",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "10:00"
+  },
+  {
+   "id": 4,
+   "titel": "22k-Raise statt Beförderung",
+   "thema": "Karriere/Burnout",
+   "tags": [],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-05",
+   "slot": "abend",
+   "status": "geplant",
+   "datei": "reddit_short5/raise_entwurf_v3_wow.mp4",
+   "datei_klein": "reddit_short/klein/raise.mp4",
+   "notiz": "Sa 5.12. 19 Uhr",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "19:00"
+  },
+  {
+   "id": 5,
+   "titel": "Hochzeit ohne Abendessen (NL)",
+   "thema": "Hochzeit",
+   "tags": [
+    "Kulturschock"
+   ],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-06",
+   "slot": "vormittag",
+   "status": "geplant",
+   "datei": "reddit_short6/hochzeit_ohne_abendessen_v1.mp4",
+   "datei_klein": "",
+   "notiz": "So 6.12. 10:00 Berlin, YT + TikTok geplant. YT-Titel = Reddit-Titel, TikTok Caption 'Dinner not included?!'. Video 5/5 Wow.",
+   "youtube": {
+    "status": "geplant",
+    "url": "https://youtube.com/shorts/P_JuMGBZF58",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "geplant",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "10:00",
+   "vorschau": "/_blob/27b18c336518b740f083f0f39e59d45a"
+  },
+  {
+   "id": 6,
+   "titel": "Schwiegereltern-Urlaub Streit",
+   "thema": "Familie/Schwiegereltern",
+   "tags": [
+    "AITAH",
+    "Familie"
+   ],
+   "sound": "Get Out",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-06",
+   "slot": "nachmittag",
+   "status": "geplant",
+   "datei": "reddit_short7/schwiegereltern_getout_v1.mp4",
+   "datei_klein": "reddit_short7/schwiegereltern_getout_v1_klein.mp4",
+   "notiz": "Sound Get Out Video 1/5. YouTube-Titel: I told my wife her parents are ungrateful - AITAH? (Original-Reddit-Titel, nur YouTube). Datei 9,2 MB, 95 s. Geplant So 6.12. 15:00 Berlin auf YouTube + TikTok, keine Urheberrechts-/Content-Hinweise.",
+   "youtube": {
+    "status": "geplant",
+    "url": "https://youtube.com/shorts/UF0hiwKsOaQ",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "geplant",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "15:00",
+   "vorschau": "/_blob/4d3ba89bc0a11ba37425c692372cebc8"
+  },
+  {
+   "id": 7,
+   "titel": "My husband rates a 12 on the LACE scale",
+   "thema": "Gesundheit/Ehepaar (Krankenhaus-Risikoscore, Sorge)",
+   "tags": [
+    "Gesundheit",
+    "Senioren",
+    "Caregiver"
+   ],
+   "sound": "Get Out",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-06",
+   "slot": "abend",
+   "status": "fertig (Entwurf, wartet auf Nicos Sichtung)",
+   "datei": "reddit_short8/lace_getout_v1.mp4",
+   "datei_klein": "reddit_short8/lace_getout_v1_klein.mp4",
+   "notiz": "Get Out 2/5 (Rotation von Minecraft Cave auf Get Out geändert laut Koordinator). Slot So 6.12. 19:00. Subreddit r/GirlDinnerDiaries.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "uhrzeit": "19:00",
+   "vorschau": "/_blob/20dfa1731240f5f4f1ef36d4627fe9ec"
+  },
+  {
+   "id": 8,
+   "titel": "My cousin is barely literate. Can I even help him?",
+   "thema": "Familie/Bildung (Cousin kaum literat)",
+   "tags": [
+    "Familie",
+    "Bildung",
+    "Ratschlag"
+   ],
+   "sound": "Wow",
+   "stimme": "Michelle +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-07",
+   "slot": "vormittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short9/cousin_wow_v1.mp4",
+   "datei_klein": "reddit_short9/cousin_wow_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Michelle +15 %. Subreddit r/AmItheAsshole-artig(Ratschlag). Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "My 14 year old cousin can barely write. Should I help him? #reddit #redditstories #storytime #minecraft #PubBrawl",
+   "uhrzeit": "10:00"
+  },
+  {
+   "id": 9,
+   "titel": "I have been secretly failing my job evaluations on purpose to collect free paychecks",
+   "thema": "Karriere/Arbeit (Job-Evaluations absichtlich durchfallen)",
+   "tags": [
+    "Karriere",
+    "Arbeit",
+    "Remote"
+   ],
+   "sound": "Get Out",
+   "stimme": "Michelle +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-07",
+   "slot": "nachmittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short10/jobeval_getout_v1.mp4",
+   "datei_klein": "reddit_short10/jobeval_getout_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Michelle +15 %. Subreddit r/offmychest-artig. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "He fails his job evaluations on purpose to get paid twice #reddit #redditstories #storytime #remotework #PubBrawl",
+   "uhrzeit": "15:00"
+  },
+  {
+   "id": 10,
+   "titel": "How can I ask my friend to stop inviting her husband everywhere?",
+   "thema": "Freundschaft (Freundin lädt immer Ehemann ein)",
+   "tags": [
+    "Freundschaft",
+    "Beziehung",
+    "Ratschlag"
+   ],
+   "sound": "Minecraft Cave",
+   "stimme": "Michelle +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-07",
+   "slot": "abend",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short11/friend_husband_cave_v1.mp4",
+   "datei_klein": "reddit_short11/friend_husband_cave_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Michelle +15 %. Subreddit r/relationship_advice-artig. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "She keeps bringing her husband to every hangout. Am I wrong? #reddit #redditstories #friendship #storytime #PubBrawl",
+   "uhrzeit": "19:00"
+  },
+  {
+   "id": 11,
+   "titel": "My professor skips Turnitin completely and asks three random \"why did you cut this\" questions from o",
+   "thema": "Uni/KI (Professor Version History statt Turnitin)",
+   "tags": [
+    "Uni",
+    "KI",
+    "Studium"
+   ],
+   "sound": "Wow",
+   "stimme": "Guy +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-08",
+   "slot": "vormittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short12/professor_wow_v1.mp4",
+   "datei_klein": "reddit_short12/professor_wow_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Guy +15 %. Subreddit r/college-artig. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "This professor beat AI cheating with one simple trick #reddit #redditstories #college #ai #PubBrawl",
+   "uhrzeit": "10:00"
+  },
+  {
+   "id": 12,
+   "titel": "Offered to resign, finally got my revenge",
+   "thema": "Rache/Arbeit (Petty Revenge Paramedic-Chef)",
+   "tags": [
+    "Petty Revenge",
+    "Arbeit",
+    "Karriere"
+   ],
+   "sound": "Get Out",
+   "stimme": "Guy +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-08",
+   "slot": "nachmittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short13/paramedic_getout_v1.mp4",
+   "datei_klein": "reddit_short13/paramedic_getout_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Guy +15 %. Subreddit r/pettyrevenge. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "He got fired, then they begged him to come back. #reddit #redditstories #pettyrevenge #storytime #PubBrawl",
+   "uhrzeit": "15:00"
+  },
+  {
+   "id": 13,
+   "titel": "WIBTA if I skipped my cousin's wedding because she seated me with people I don't know?",
+   "thema": "Familie/Hochzeit (WIBTA Sitzplatz Cousine)",
+   "tags": [
+    "Hochzeit",
+    "Familie",
+    "Cousine"
+   ],
+   "sound": "Minecraft Cave",
+   "stimme": "Guy +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-08",
+   "slot": "abend",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short14/wedding_seat_cave_v1.mp4",
+   "datei_klein": "reddit_short14/wedding_seat_cave_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Guy +15 %. Subreddit r/WouldIBeTheAhole. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "Would I be the asshole if I skipped my cousin's wedding over the seating chart? #reddit #redditstories #wedding #storytime #PubBrawl",
+   "uhrzeit": "19:00"
+  },
+  {
+   "id": 14,
+   "titel": "Just caught my second deepfake job candidate in a week and I'm kinda freaking out",
+   "thema": "Karriere/Tech (Deepfake-Bewerber)",
+   "tags": [
+    "Recruiting",
+    "KI",
+    "Deepfake"
+   ],
+   "sound": "Wow",
+   "stimme": "Aria +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-09",
+   "slot": "vormittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short15/deepfake_wow_v1.mp4",
+   "datei_klein": "reddit_short15/deepfake_wow_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Aria +15 %. Subreddit r/recruiting. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "Recruiter catches deepfake job candidates on video calls #reddit #redditstories #ai #deepfake #PubBrawl",
+   "uhrzeit": "10:00"
+  },
+  {
+   "id": 15,
+   "titel": "You get $10 million if you can finish one of these challenges in 1 year",
+   "thema": "Hypothetisch (10-Millionen-Challenges)",
+   "tags": [
+    "Hypothetisch",
+    "Challenge",
+    "Humor"
+   ],
+   "sound": "Get Out",
+   "stimme": "Aria +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-09",
+   "slot": "nachmittag",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short16/challenges_getout_v1.mp4",
+   "datei_klein": "reddit_short16/challenges_getout_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Aria +15 %. Subreddit r/hypotheticalsituation. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "Would you take these $10 million challenges? #reddit #redditstories #hypothetical #funny #PubBrawl",
+   "uhrzeit": "15:00"
+  },
+  {
+   "id": 16,
+   "titel": "AITA for refusing to call my mom by her chosen grandmother name?",
+   "thema": "Familie (AITA Oma-Name Mor)",
+   "tags": [
+    "Familie",
+    "AITA",
+    "Kinder"
+   ],
+   "sound": "Minecraft Cave",
+   "stimme": "Aria +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-09",
+   "slot": "abend",
+   "status": "fertig (Entwurf, wartet auf Nicos Go zum Planen)",
+   "datei": "reddit_short17/oma_mor_cave_v1.mp4",
+   "datei_klein": "reddit_short17/oma_mor_cave_v1_klein.mp4",
+   "notiz": "Stimmen-Test: Aria +15 %. Subreddit r/AITH. Slot laut Koordinator-Plan (Nico: 3 Hooks pro Stimme). Titel=Original-Posttitel.",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": [
+    "YouTube",
+    "TikTok"
+   ],
+   "tiktok_caption": "Am I the asshole for refusing to call my mom by her grandma name? #reddit #redditstories #aita #family #PubBrawl",
+   "uhrzeit": "19:00"
+  },
+  {
+   "id": 17,
+   "titel": "(Story offen)",
+   "thema": "",
+   "tags": [],
+   "sound": "Wow",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-10",
+   "slot": "vormittag",
+   "status": "Backlog",
+   "datei": "",
+   "datei_klein": "",
+   "notiz": "Platzhalter laut Rotation, Sound/Slot nur ändern, wenn nötig",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": []
+  },
+  {
+   "id": 18,
+   "titel": "(Story offen)",
+   "thema": "",
+   "tags": [],
+   "sound": "Get Out",
+   "stimme": "Andrew +15 %",
+   "thumbnail": "Standard",
+   "datum": "2026-12-10",
+   "slot": "nachmittag",
+   "status": "Backlog",
+   "datei": "",
+   "datei_klein": "",
+   "notiz": "Platzhalter laut Rotation, Sound/Slot nur ändern, wenn nötig",
+   "youtube": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "ang_prozent": null,
+    "weggewischt_prozent": null,
+    "gesehen_prozent": null
+   },
+   "tiktok": {
+    "status": "",
+    "url": "",
+    "gemessen_am": "",
+    "stunden_seit_post": null,
+    "views": null,
+    "likes": null,
+    "kommentare": null,
+    "shares": null,
+    "ang_sekunden": null,
+    "finish_prozent": null
+   },
+   "plattformen": []
+  }
+ ]
+}
